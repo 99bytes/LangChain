@@ -4,3 +4,4 @@ __pycache__/
 *.log
 *.sqlite3
 .pytest_cache/
+.ipynb_checkpoints/
